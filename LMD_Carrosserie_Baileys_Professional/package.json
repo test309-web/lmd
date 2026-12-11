@@ -1,0 +1,21 @@
+{
+  "name": "lmd-carrosserie-baileys-professional",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp customer support assistant for LMD Carrosserie using Baileys and OpenRouter",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/ai.js && node --check src/business.js && node --check src/config.js && node --check src/logger.js && node --check src/message-utils.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.0",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
